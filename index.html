@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>El Sol de México · Mexican Restaurant · Jacksonville, FL</title>
+<meta name="description" content="A family-run Mexican kitchen on Blanding Boulevard. Tacos, mariscos, caldos, fajitas, and tres leches — Jacksonville, FL. Order online for pickup." />
+<meta property="og:title" content="El Sol de México · Jacksonville, FL" />
+<meta property="og:description" content="A family kitchen on Blanding Blvd. Tacos, mariscos, fajitas, tres leches. Order online." />
+<meta property="og:image" content="assets/photos/14.jpg" />
+<link rel="icon" href="assets/logo.webp" type="image/webp" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="landing-a.css" />
+</head>
+<body class="dir-a">
+
+<header class="topbar">
+  <a class="topbar-brand" href="#top" onclick="event.preventDefault();smoothScrollTo('top')">
+    <img src="assets/logo.webp" alt="El Sol de México" />
+  </a>
+  <nav class="topbar-nav">
+    <a href="#dishes" onclick="event.preventDefault();smoothScrollTo('dishes')">Dishes</a>
+    <a href="#menu"   onclick="event.preventDefault();smoothScrollTo('menu')">Menu</a>
+    <a href="#gallery" onclick="event.preventDefault();smoothScrollTo('gallery')">Gallery</a>
+    <a href="#visit"  onclick="event.preventDefault();smoothScrollTo('visit')">Visit</a>
+  </nav>
+  <a class="topbar-order" id="topbar-order-link" target="_blank" rel="noopener">
+    <span class="dot"></span>Order online
+  </a>
+</header>
+
+<main id="top">
+
+  <!-- ============== HERO ============== -->
+  <section class="hero">
+    <div class="hero-ribbon">
+      <span>★</span><span>Cocina Mexicana</span><span>★</span><span>Jacksonville, FL</span><span>★</span>
+      <span>Cocina Mexicana</span><span>★</span><span>Jacksonville, FL</span><span>★</span>
+      <span>Cocina Mexicana</span><span>★</span><span>Jacksonville, FL</span><span>★</span>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">
+          <span class="hero-eyebrow-pip"></span>
+          A family kitchen on Blanding Blvd · since 2019
+        </p>
+        <h1 class="hero-title">
+          Tacos, tortas <span class="hero-amp">&amp;</span><br />
+          a little <em>sunshine</em>.
+        </h1>
+        <p class="hero-sub">
+          Hand-pressed tortillas, slow-braised birria, mariscos with the
+          shells still cold — El Sol de México brings the corner cantina to
+          your block. Pull up a chair, the salsa's already on the table.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" id="hero-order-link" target="_blank" rel="noopener">
+            Order for pickup →
+          </a>
+          <a class="btn btn-ghost" href="#menu" onclick="event.preventDefault();smoothScrollTo('menu')">
+            See the menu
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>Open today</strong><span id="hero-today">—</span></div>
+          <div><strong>Call</strong><a href="tel:+19043613930">(904) 361-3930</a></div>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="hero-photo hero-photo-a">
+          <img src="assets/photos/14.jpg" alt="Al pastor tacos with lime" />
+        </div>
+        <div class="hero-photo hero-photo-b">
+          <img src="assets/photos/03.jpg" alt="Grilled shrimp" />
+        </div>
+        <div class="hero-photo hero-photo-c">
+          <img src="assets/photos/18.jpg" alt="Jarritos sodas on the bar" />
+        </div>
+        <div class="hero-burst" aria-hidden="true">
+          <svg viewBox="0 0 200 200" width="100%" height="100%">
+            <g fill="currentColor">
+              <circle cx="100" cy="100" r="56" />
+              <g>
+                <rect x="96" y="6" width="8" height="22" />
+                <rect x="96" y="172" width="8" height="22" />
+                <rect x="6" y="96" width="22" height="8" />
+                <rect x="172" y="96" width="22" height="8" />
+                <rect x="96" y="6" width="8" height="22" transform="rotate(45 100 100)" />
+                <rect x="96" y="6" width="8" height="22" transform="rotate(-45 100 100)" />
+                <rect x="96" y="6" width="8" height="22" transform="rotate(90 100 100) translate(0 0)" />
+              </g>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-stamp">
+          <span class="stamp-top">est.</span>
+          <span class="stamp-big">2019</span>
+          <span class="stamp-bot">Blanding Blvd</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FEATURED DISHES ============== -->
+  <section class="section dishes" id="dishes">
+    <div class="section-head">
+      <span class="section-eyebrow">— Lo que pedimos siempre</span>
+      <h2 class="section-title">A few favorites from <em>la cocina</em>.</h2>
+    </div>
+
+    <div class="dish-grid">
+      <article class="dish dish-1">
+        <div class="dish-img"><img src="assets/photos/17.jpg" alt="Carne asada plate" /></div>
+        <div class="dish-body">
+          <div class="dish-tag">Plato Típico</div>
+          <h3>Carne Asada</h3>
+          <p>Marinated grilled steak, rice, beans, chile relleno, and warm tortillas.</p>
+          <span class="dish-price">$18.99</span>
+        </div>
+      </article>
+
+      <article class="dish dish-2">
+        <div class="dish-img"><img src="assets/photos/14.jpg" alt="Tacos al pastor" /></div>
+        <div class="dish-body">
+          <div class="dish-tag">Tacos</div>
+          <h3>Pastor &amp; Asada</h3>
+          <p>Hand-pressed corn tortillas, marinated pork or grilled steak, cilantro, onion, lime.</p>
+          <span class="dish-price">from $4.00</span>
+        </div>
+      </article>
+
+      <article class="dish dish-3">
+        <div class="dish-img"><img src="assets/photos/20.jpg" alt="Caldo de mariscos seafood soup" /></div>
+        <div class="dish-body">
+          <div class="dish-tag">Caldo</div>
+          <h3>Caldo de Mariscos</h3>
+          <p>Shrimp, mussels, and clams simmered in a deep red seafood broth.</p>
+          <span class="dish-price">$22.99</span>
+        </div>
+      </article>
+
+      <article class="dish dish-4">
+        <div class="dish-img"><img src="assets/photos/05.jpg" alt="Whole fried mojarra" /></div>
+        <div class="dish-body">
+          <div class="dish-tag">Whole Fish</div>
+          <h3>Mojarra Frita</h3>
+          <p>Whole crispy tilapia served with rice, beans, salad, and fresh tortillas.</p>
+          <span class="dish-price">$22.99</span>
+        </div>
+      </article>
+
+      <article class="dish dish-5">
+        <div class="dish-img"><img src="assets/photos/10.png" alt="Mexican street corn" /></div>
+        <div class="dish-body">
+          <div class="dish-tag">Aperitivo</div>
+          <h3>Elote</h3>
+          <p>Grilled corn rolled in mayo, cotija, Valentina, and a dusting of Tajín.</p>
+          <span class="dish-price">$4.99</span>
+        </div>
+      </article>
+
+      <article class="dish dish-6 dish-promo">
+        <div class="dish-body">
+          <div class="dish-tag">Para la mesa</div>
+          <h3>El Sol Fajita, $22</h3>
+          <p>Chicken, steak, shrimp, and chorizo on a sizzling skillet with peppers, onions, rice, beans, and tortillas — built to share.</p>
+          <a class="dish-link" href="#menu" onclick="event.preventDefault();smoothScrollTo('menu')">See full menu →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============== FULL MENU ============== -->
+  <section class="section menu" id="menu">
+    <div class="section-head menu-head">
+      <span class="section-eyebrow">— Carta completa</span>
+      <h2 class="section-title">The full menu.</h2>
+      <p class="section-lede">Browse by category. Prices and items refreshed from the kitchen.</p>
+    </div>
+    <div id="menu-mount"></div>
+  </section>
+
+  <!-- ============== GALLERY ============== -->
+  <section class="section gallery-section" id="gallery">
+    <div class="section-head">
+      <span class="section-eyebrow">— De la cocina</span>
+      <h2 class="section-title">Photographs from the dining room.</h2>
+    </div>
+    <div id="gallery-mount"></div>
+  </section>
+
+  <!-- ============== VISIT ============== -->
+  <section class="section visit" id="visit">
+    <div class="visit-grid">
+      <div class="visit-info">
+        <span class="section-eyebrow">— Pasen, pasen</span>
+        <h2 class="section-title">Come visit.</h2>
+
+        <div class="visit-block">
+          <div class="visit-label">Address</div>
+          <a class="visit-address" target="_blank" rel="noopener"
+             href="https://maps.google.com/?q=5024+Blanding+Blvd+Jacksonville+FL+32210">
+            5024 Blanding Blvd<br />Jacksonville, FL 32210
+          </a>
+        </div>
+
+        <div class="visit-block">
+          <div class="visit-label">Call us</div>
+          <a class="visit-phone" href="tel:+19043613930">(904) 361-3930</a>
+        </div>
+
+        <div class="visit-block">
+          <div class="visit-label">Hours</div>
+          <div id="hours-mount"></div>
+        </div>
+
+        <div class="visit-cta">
+          <a class="btn btn-primary" id="visit-order-link" target="_blank" rel="noopener">Order online →</a>
+          <a class="btn btn-ghost" target="_blank" rel="noopener"
+             href="https://maps.google.com/?q=5024+Blanding+Blvd+Jacksonville+FL+32210">
+            Get directions
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-map">
+        <iframe
+          src="https://maps.google.com/maps?q=5024%20Blanding%20Blvd%20Jacksonville%20FL%2032210&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          width="100%" height="100%" frameborder="0"
+          style="border:0;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="visit-map-pin">
+          <div class="pin-card">
+            <div class="pin-name">El Sol de México</div>
+            <div class="pin-sub">5024 Blanding Blvd</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.webp" alt="El Sol de México" />
+        <p>Bringing a piece of México to Blanding Boulevard, one plate at a time.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-label">Visit</div>
+        5024 Blanding Blvd<br />Jacksonville, FL 32210
+      </div>
+      <div class="footer-col">
+        <div class="footer-label">Reach us</div>
+        <a href="tel:+19043613930">(904) 361-3930</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-label">Order</div>
+        <a id="footer-order-link" target="_blank" rel="noopener">Pickup &amp; delivery →</a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>© El Sol de México · Restaurant</span>
+      <span class="footer-flag">🇲🇽</span>
+    </div>
+  </footer>
+
+</main>
+
+<!-- Floating order CTA -->
+<a class="float-order" id="float-order-link" target="_blank" rel="noopener">
+  <span class="float-order-icon">→</span>
+  <span class="float-order-text"><strong>Order online</strong><em>Pickup &amp; delivery</em></span>
+</a>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="data.js"></script>
+<script type="text/babel" src="shared.jsx"></script>
+<script type="text/babel">
+  // Wire order URL into every link
+  const orderUrl = window.SDM_INFO.orderUrl;
+  ["topbar-order-link", "hero-order-link", "visit-order-link", "footer-order-link", "float-order-link"]
+    .forEach((id) => { const el = document.getElementById(id); if (el) el.href = orderUrl; });
+
+  // Today label
+  const today = window.SDM_INFO.hours[new Date().getDay()];
+  document.getElementById("hero-today").textContent = today ? today.hours : "—";
+
+  // Apply default palette
+  window.applyPalette("original");
+
+  // Mount React widgets
+  ReactDOM.createRoot(document.getElementById("menu-mount")).render(
+    <MenuExplorer pillStyle="pill" layout="cards" />
+  );
+  ReactDOM.createRoot(document.getElementById("gallery-mount")).render(
+    <GalleryLightbox photos={window.SDM_PHOTOS} layout="mosaic" />
+  );
+  ReactDOM.createRoot(document.getElementById("hours-mount")).render(
+    <HoursBlock />
+  );
+</script>
+</body>
+</html>
